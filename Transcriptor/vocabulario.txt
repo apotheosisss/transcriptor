@@ -1,0 +1,2 @@
+# Opcional: nombres propios, empresas o modismos que se repiten en tus audios.
+# Uno por linea, sin el # al inicio. Pocos y precisos: una lista larga empeora el resultado.

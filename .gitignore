@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+Transcriptor/*
+!Transcriptor/vocabulario.txt
